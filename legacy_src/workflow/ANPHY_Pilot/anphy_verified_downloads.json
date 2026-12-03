@@ -1,0 +1,142 @@
+{
+  "EPCTL05.zip": {
+    "bytes": 2635045162,
+    "mtime_ns": 1791468834314739100,
+    "sha256": "b0d8f445f78ff5b1b94245af2e139dfc81da69f0d1e8ec36f244652bb80377b0"
+  },
+  "EPCTL07.zip": {
+    "bytes": 3164559524,
+    "mtime_ns": 1791468358640979100,
+    "sha256": "2d6e8b4775ce448912efb5ce90ae2a61ff79988ea12d0861267a964ebaf35f48"
+  },
+  "EPCTL11.zip": {
+    "bytes": 2482985382,
+    "mtime_ns": 1791463485754178100,
+    "sha256": "c0b2b048b6950bf33b8bea5885df2a40630b4b505d0c92587f2d13751353d2a5"
+  },
+  "EPCTL14.zip": {
+    "bytes": 2611167927,
+    "mtime_ns": 1791463476813636500,
+    "sha256": "beb64ac2efd3c554ea91d7d1238ef28439645f870fb2e375109c0ed4af21aadb"
+  },
+  "EPCTL18.zip": {
+    "bytes": 2949940055,
+    "mtime_ns": 1791468347589266500,
+    "sha256": "d29fe8ee2f70fc27b2ec59fb6c895442a3e7d08edd3763ecfcf6d77aadf944e5"
+  },
+  "EPCTL25.zip": {
+    "bytes": 3175982273,
+    "mtime_ns": 1791467341076273400,
+    "sha256": "ea50ea64d5f6ba6358ba4312a93794e8912ad6aae39e1f646971a39a67b176e2"
+  },
+  "EPCTL29.zip": {
+    "bytes": 2858047411,
+    "mtime_ns": 1791467321001374300,
+    "sha256": "4291f2c9c8e37a1462cda999c026ef451aeb1a0da88ba360617cb32ad080e0f5"
+  },
+  "EPCTL01-2025.zip": {
+    "bytes": 3274969653,
+    "mtime_ns": 1791470665619151500,
+    "sha256": "b0c123743cbad21ef81a715b7bfeaface30fa5dead268013bf75766dd57e8d57"
+  },
+  "EPCTL02.zip": {
+    "bytes": 3217634786,
+    "mtime_ns": 1791471157987656700,
+    "sha256": "feae07afea8dac723fd79f8c5908b793a6266439969c9ff7db7d592158289593"
+  },
+  "EPCTL03.zip": {
+    "bytes": 2839144135,
+    "mtime_ns": 1791471593137859900,
+    "sha256": "650923fbc8c2dc2ebc9ce385d796620e0064eb022f210522aaa33a779721d837"
+  },
+  "EPCTL04.zip": {
+    "bytes": 2544698076,
+    "mtime_ns": 1791471981321123300,
+    "sha256": "0c43af9f5ed7a773a0552c80edf4c64e723fb51b5f9a5cc8e5a356640569ce03"
+  },
+  "EPCTL06.zip": {
+    "bytes": 2636044262,
+    "mtime_ns": 1791472389509522400,
+    "sha256": "4f5bb846a663038f20c11d50892962fec645e0a5826fcbd1e061e38648e80b67"
+  },
+  "EPCTL09.zip": {
+    "bytes": 3140714664,
+    "mtime_ns": 1791472867636233800,
+    "sha256": "4c11d1807e275fd7f59b61221f9cb9e39b1fd87cc5274f4e43e144915e708f14"
+  },
+  "EPCTL10.zip": {
+    "bytes": 3089852771,
+    "mtime_ns": 1791473338712981500,
+    "sha256": "2a3aed7840ee35ef692d9b152245e9ed52f8ce581b0bc0b245cb6d285f08e5f7"
+  },
+  "EPCTL12.zip": {
+    "bytes": 2687247262,
+    "mtime_ns": 1791473749109088700,
+    "sha256": "503d07364a166fd68ea7bf5f093f5ef7b8577c37712357f3d92f7fe3cef394ba"
+  },
+  "EPCTL13.zip": {
+    "bytes": 3034723602,
+    "mtime_ns": 1791474211373322000,
+    "sha256": "f3dfd5c7caec2f96fa4d765c41b556da72d20baea1ced614a1730699243a0d49"
+  },
+  "EPCTL15.zip": {
+    "bytes": 2721005835,
+    "mtime_ns": 1791474626751094400,
+    "sha256": "7ae8da6c6c7b7f3abad8b2d3ee36546d673e5b563b37361de73bccef65bc762e"
+  },
+  "EPCTL16.zip": {
+    "bytes": 3400497173,
+    "mtime_ns": 1791475145255267800,
+    "sha256": "aa239b093a0ec0bb5e26d3e894a8ee308cbf5082defe93be559e26d873ac19dd"
+  },
+  "EPCTL17.zip": {
+    "bytes": 3426316535,
+    "mtime_ns": 1791475668511004900,
+    "sha256": "d09d54aea08ef883083eecf665893f54a64c1b807aa325afdc21deb661660a1b"
+  },
+  "EPCTL19.zip": {
+    "bytes": 3042637865,
+    "mtime_ns": 1791476132995800100,
+    "sha256": "0cb5aa25ded09037d58a27ad18eefd335800f7546ed8a4feb629d384ee8e5e23"
+  },
+  "EPCTL20.zip": {
+    "bytes": 3052221436,
+    "mtime_ns": 1791476597753603600,
+    "sha256": "9845beda95fc43532edf31a67182b2893eac11c8c2f88138f1c9edd9c4fce60c"
+  },
+  "EPCTL21.zip": {
+    "bytes": 3089705826,
+    "mtime_ns": 1791477067419967700,
+    "sha256": "eb6d7a9ff01aa11c8fcbca140c363f7cbc886258b4b507152b71919d76a7eb5a"
+  },
+  "EPCTL22.zip": {
+    "bytes": 3280089027,
+    "mtime_ns": 1791477566288734900,
+    "sha256": "e9cbc13197b4d31a66c5a8bb0b8530ef57096236ab11183aeeb716775deceaa9"
+  },
+  "EPCTL23.zip": {
+    "bytes": 3457285819,
+    "mtime_ns": 1791478092055477000,
+    "sha256": "5a315ac10bab20d1f052dc86054a801900758ccfbb18dbabc8a3257b7b2eb5e4"
+  },
+  "EPCTL24.zip": {
+    "bytes": 3368548040,
+    "mtime_ns": 1791478607322128300,
+    "sha256": "e4e915dd3c4a94afa84e53740bdf5e5e9f538d5945ee8d12ab6b885175893bec"
+  },
+  "EPCTL26.zip": {
+    "bytes": 3949867848,
+    "mtime_ns": 1791479211892982000,
+    "sha256": "4437211771e1cd316d5bbd06ca1227d05c8c542b01e8da7c4f78446995db668e"
+  },
+  "EPCTL27.zip": {
+    "bytes": 3478391592,
+    "mtime_ns": 1791479742275799400,
+    "sha256": "ac1a6359365af884102128b4d89d02f06d17515defda488dbe4f8d9e257f0b43"
+  },
+  "EPCTL28.zip": {
+    "bytes": 3212236050,
+    "mtime_ns": 1791480235723057200,
+    "sha256": "b4aa9dbbf5d51bae84bab434e7dd2ac680aef5781a584a40e4f20ade8e67e878"
+  }
+}

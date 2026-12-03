@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "date": "2026-10-09",
+  "protocol_sha256": "28b83a8e7a76de9e62d6df2f9ce2852cec5a7fc1a28a0d2f3966128738b5b254",
+  "source_manifest_sha256": "d227be4e62f16aae50180c10c644b7c14d9985eea64d4a36b7f8ea475c6aba36",
+  "status": "Local protocol fixed before held-out result inspection; code verification pending",
+  "primary_endpoints": [
+    "Spearman C1 versus W/N1/N2/N3 rank",
+    "Mean R1 contrast W minus N3",
+    "Median paired N2 contrast late minus early"
+  ],
+  "held_out_results_read": false
+}

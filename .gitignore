@@ -1,0 +1,8 @@
+artifacts/
+validation_runs/
+.venv/
+__pycache__/
+*.pyc
+*.partial
+*.log
+.DS_Store

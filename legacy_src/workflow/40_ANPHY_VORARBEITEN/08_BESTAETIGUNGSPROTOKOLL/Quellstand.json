@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-09",
+  "status": "Draft 0.1, not frozen",
+  "development": [
+    "EPCTL11",
+    "EPCTL14",
+    "EPCTL25",
+    "EPCTL29",
+    "EPCTL07",
+    "EPCTL18",
+    "EPCTL05"
+  ],
+  "confirmation": [
+    "EPCTL01",
+    "EPCTL02",
+    "EPCTL03",
+    "EPCTL04",
+    "EPCTL06",
+    "EPCTL09",
+    "EPCTL10",
+    "EPCTL12",
+    "EPCTL13",
+    "EPCTL15",
+    "EPCTL16",
+    "EPCTL17",
+    "EPCTL19",
+    "EPCTL20",
+    "EPCTL21",
+    "EPCTL22",
+    "EPCTL23",
+    "EPCTL24",
+    "EPCTL26",
+    "EPCTL27",
+    "EPCTL28"
+  ],
+  "source_sha256": {
+    "C:\\HNO\\ANPHY_Pilot\\pilot.py": "bee5f3f4d8e9322b5194d0dde721f07173164a372ea7a57bffcc86460b221909",
+    "C:\\HNO\\ANPHY_Pilot\\quarter.py": "e4e9031822f902aac4ae63f50abfae6efdbe4d4da6d36cbb99ca1c85ae53814c",
+    "C:\\HNO\\ANPHY_Pilot\\strict_frozen.py": "6f5cd1a2dd38d3070a07e8a8f39b2c98c0bedc740341a00bf5682fa8c62923cf",
+    "C:\\HNO\\40_ANPHY_VORARBEITEN\\07_C1_BATCH\\anphy_c1_batch.py": "53ebd43e5b904897a54e10d016a270b3d3fe654f5bd95d854c535e63e9741842",
+    "C:\\HNO\\40_ANPHY_VORARBEITEN\\07_C1_BATCH\\Konfiguration\\channels.json": "b6e81a7903f435c5b9b2c04c119e27eec68fc8cb74105609e3591afa545c7c43",
+    "C:\\HNO\\40_ANPHY_VORARBEITEN\\07_C1_BATCH\\Konfiguration\\filter.npy": "ec31c8c7049e3140c2f664269a7dc3f1268bd6cc36b6b97068330f179ec75de9",
+    "C:\\HNO\\40_ANPHY_VORARBEITEN\\07_C1_BATCH\\Konfiguration\\method.json": "080ee87a12c976df3a447448e630ca84e8a87d63951a13b104c68e6ead0fa82a",
+    "C:\\HNO\\40_ANPHY_VORARBEITEN\\07_C1_BATCH\\Konfiguration\\PCA_model.pkl": "12153f0a366095ad4acf424b83b0eb9ed4c43d9ff585c0b30411e7c6b174174b",
+    "C:\\HNO\\40_ANPHY_VORARBEITEN\\02_RAEUMLICHE_PCA\\Ergebnisse\\absolute_model.npz": "dd31c73a349c020ea30ddd98a44ca4d6e9a5bb0fb8629a7bb1d1c19d3e353c11",
+    "C:\\HNO\\40_ANPHY_VORARBEITEN\\02_RAEUMLICHE_PCA\\Ergebnisse\\contrast_model.npz": "c177704530581c10d1ac1f9a26ea695dc599837c370988807bec15b14ccd802f",
+    "C:\\HNO\\40_ANPHY_VORARBEITEN\\04_FRUEHE_SPAETE_NACHT\\early_late.py": "f134e794e00603bde0a5edf8fcabdc1b60523a9877f74fbd1491e17895d562cc",
+    "C:\\HNO\\40_ANPHY_VORARBEITEN\\06_EOG_BEREINIGUNG\\clean_eog.py": "29a413824ef5b857b646a68626b87004aa8aaed8fdeb2764fe7fe0ce4d0dd72d"
+  },
+  "held_out_result_arrays_read": false
+}

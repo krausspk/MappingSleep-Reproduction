@@ -1,0 +1,10 @@
+Reproduktionspaket zum Paper "Mapping Sleep with EEG: Global Dynamics and Regional Differences".
+
+Die englische README.md enthaelt die Anleitung, die Datenquellen und die Unterscheidung zwischen schneller Reproduktion mit abgeleiteten Daten und vollstaendiger Neuberechnung.
+
+Das Paket enthaelt keine EEG-, EOG- oder EMG-Rohsignale, keine Aufnahme-Archive und keine kurzen Rohsignal-Auschnitte. Die Originaldaten werden separat von ANPHY-Sleep bezogen:
+https://doi.org/10.17605/OSF.IO/R26FH
+
+Zum Weitergeben/Herunterladen kann Mapping_Sleep_Reproduction.zip genutzt werden. Nicht innerhalb dieses oeffentlich geteilten Ordners rechnen oder Rohdaten herunterladen. Ergebnis- und Rohdatenverzeichnisse immer separat angeben.
+
+DATA_AVAILABILITY_DRAFT.txt enthaelt einen Textvorschlag fuer das Manuskript; den Platzhalter durch den tatsaechlichen oeffentlichen Dropbox-Link ersetzen.

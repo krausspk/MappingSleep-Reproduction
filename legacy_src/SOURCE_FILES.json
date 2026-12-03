@@ -1,0 +1,1190 @@
+[
+  {
+    "source": "40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/plot_global_contrast.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/plot_global_contrast.py",
+    "source_sha256": "45b4d07dbf2514a665d8b19885f210c268b8b9fc46acb9d0c540623700828f15",
+    "packaged_sha256": "45b4d07dbf2514a665d8b19885f210c268b8b9fc46acb9d0c540623700828f15"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/plot_pooled_global_contrast.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/plot_pooled_global_contrast.py",
+    "source_sha256": "41742bed34de6784ea308f0cc8a008265ce01de5759c807adeb6e149fe141224",
+    "packaged_sha256": "41742bed34de6784ea308f0cc8a008265ce01de5759c807adeb6e149fe141224"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/plot_regional_curves.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/plot_regional_curves.py",
+    "source_sha256": "0da3554400848e379f6091d786cda0875c837677afb3504a28a5d5941fd1a9e3",
+    "packaged_sha256": "0da3554400848e379f6091d786cda0875c837677afb3504a28a5d5941fd1a9e3"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/plot_stage_contrast.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/plot_stage_contrast.py",
+    "source_sha256": "900ea7aef19214abe65fcf2cf41266ccc985a260846bdeeea1a909a4f779f9fe",
+    "packaged_sha256": "900ea7aef19214abe65fcf2cf41266ccc985a260846bdeeea1a909a4f779f9fe"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/r1_temporal.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/r1_temporal.py",
+    "source_sha256": "4834d406c942dcd7d79c8f4aa463799f8add6e42908d8fc3877560382976f1cb",
+    "packaged_sha256": "4834d406c942dcd7d79c8f4aa463799f8add6e42908d8fc3877560382976f1cb"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/test_r1_temporal.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/test_r1_temporal.py",
+    "source_sha256": "497e1c62302732d165bcb8a09eecc17b71cd6a032b4f5543e153ae4ba021d8a0",
+    "packaged_sha256": "497e1c62302732d165bcb8a09eecc17b71cd6a032b4f5543e153ae4ba021d8a0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/auxiliary_control.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/auxiliary_control.py",
+    "source_sha256": "44bd94e610c88ac9054a378c0ae57e182018bdb7ec30221c154d58cc91aa7b59",
+    "packaged_sha256": "44bd94e610c88ac9054a378c0ae57e182018bdb7ec30221c154d58cc91aa7b59"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/inspect_channels.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/inspect_channels.py",
+    "source_sha256": "eb687edb1dfcf6df4c5a22a1a19c19bb84ce7c76c6c97c50d447fec027d8970a",
+    "packaged_sha256": "eb687edb1dfcf6df4c5a22a1a19c19bb84ce7c76c6c97c50d447fec027d8970a"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/plot_stage_activity.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/plot_stage_activity.py",
+    "source_sha256": "163de31d39def51db60c98f560cbcbcafefe79828d2b1cc264696998accba162",
+    "packaged_sha256": "163de31d39def51db60c98f560cbcbcafefe79828d2b1cc264696998accba162"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/test_auxiliary_control.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/test_auxiliary_control.py",
+    "source_sha256": "db08cbd252761ab34d9c7c89684e42c5495dc5046c34c342e377230802ca438d",
+    "packaged_sha256": "db08cbd252761ab34d9c7c89684e42c5495dc5046c34c342e377230802ca438d"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/calibration_review.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/calibration_review.py",
+    "source_sha256": "387dd1b07d19f044e110205b79c7e935ffb9a83d502f550946eed061a5819ea5",
+    "packaged_sha256": "387dd1b07d19f044e110205b79c7e935ffb9a83d502f550946eed061a5819ea5"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/clean_eog.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/clean_eog.py",
+    "source_sha256": "29a413824ef5b857b646a68626b87004aa8aaed8fdeb2764fe7fe0ce4d0dd72d",
+    "packaged_sha256": "29a413824ef5b857b646a68626b87004aa8aaed8fdeb2764fe7fe0ce4d0dd72d"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/inspect_completed.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/inspect_completed.py",
+    "source_sha256": "02859f37ef6d93d6a52274fb93de1e32db9fa8d40f1898463aea789458f9b9f7",
+    "packaged_sha256": "02859f37ef6d93d6a52274fb93de1e32db9fa8d40f1898463aea789458f9b9f7"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/quiet_pairs.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/quiet_pairs.py",
+    "source_sha256": "175a3aecca2c0bfdf23ee50199bc64a2e679904834f8fa192585f4c1eb52eee5",
+    "packaged_sha256": "175a3aecca2c0bfdf23ee50199bc64a2e679904834f8fa192585f4c1eb52eee5"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/summarize.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/summarize.py",
+    "source_sha256": "70e788d622cc182855c2528e310cbcf5bfe059f2436b08f01960bb2d7c034a93",
+    "packaged_sha256": "70e788d622cc182855c2528e310cbcf5bfe059f2436b08f01960bb2d7c034a93"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/test_clean_eog.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/test_clean_eog.py",
+    "source_sha256": "640fa7f608da280314bc326bd49d94a5e7abeb678831e002e44e089f563df55a",
+    "packaged_sha256": "640fa7f608da280314bc326bd49d94a5e7abeb678831e002e44e089f563df55a"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/write_report.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/write_report.py",
+    "source_sha256": "ed5315d7c22a74aa3336c606f54ec21ecd7b154cbb35881bdd0cf7d33e73dc14",
+    "packaged_sha256": "ed5315d7c22a74aa3336c606f54ec21ecd7b154cbb35881bdd0cf7d33e73dc14"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Protokoll.md",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Protokoll.md",
+    "source_sha256": "de6d4ff776bdd11b0dd0173b402782ba6a1a8c06d34c526b40911e6e6d4e1a4b",
+    "packaged_sha256": "de6d4ff776bdd11b0dd0173b402782ba6a1a8c06d34c526b40911e6e6d4e1a4b"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/anphy_c1_batch.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/anphy_c1_batch.py",
+    "source_sha256": "53ebd43e5b904897a54e10d016a270b3d3fe654f5bd95d854c535e63e9741842",
+    "packaged_sha256": "53ebd43e5b904897a54e10d016a270b3d3fe654f5bd95d854c535e63e9741842"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/anphy_c1_batch_before_C1_label_fix.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/anphy_c1_batch_before_C1_label_fix.py",
+    "source_sha256": "14eeec8fa44ed46d6f966aabf43f2b1a5a38bd37d112cd5c26214aab9deacb2d",
+    "packaged_sha256": "14eeec8fa44ed46d6f966aabf43f2b1a5a38bd37d112cd5c26214aab9deacb2d"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/anphy_c1_batch_before_newline_fix.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/anphy_c1_batch_before_newline_fix.py",
+    "source_sha256": "7f8f66fcbf684e6fb63e81935a39d69e2820939561dd9ad5c5f32d97d17468d6",
+    "packaged_sha256": "7f8f66fcbf684e6fb63e81935a39d69e2820939561dd9ad5c5f32d97d17468d6"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/repair_C1_label_checkpoints.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/repair_C1_label_checkpoints.py",
+    "source_sha256": "840c9d9c2e5c37d2b4c72ff013f9d49c805a2ea99f6348e5f38e03b1747b0a8b",
+    "packaged_sha256": "840c9d9c2e5c37d2b4c72ff013f9d49c805a2ea99f6348e5f38e03b1747b0a8b"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/repair_newline_checkpoints.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/repair_newline_checkpoints.py",
+    "source_sha256": "28da852c777739119ed89dc132e12ab858154599c79570dd350b80e288ddc461",
+    "packaged_sha256": "28da852c777739119ed89dc132e12ab858154599c79570dd350b80e288ddc461"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/test_batch.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/test_batch.py",
+    "source_sha256": "70f736c349fa3cc5e818b6fae666a2ca7af2d69b57458693d38938144bccf75c",
+    "packaged_sha256": "70f736c349fa3cc5e818b6fae666a2ca7af2d69b57458693d38938144bccf75c"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/09_BESTAETIGUNG_STARTBEREIT/analyze.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/09_BESTAETIGUNG_STARTBEREIT/analyze.py",
+    "source_sha256": "5088118230a4c5d14ec4691ba40b4942ecd3135b571809ff6676f53e47cb7c97",
+    "packaged_sha256": "5088118230a4c5d14ec4691ba40b4942ecd3135b571809ff6676f53e47cb7c97"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/09_BESTAETIGUNG_STARTBEREIT/test_analyze.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/09_BESTAETIGUNG_STARTBEREIT/test_analyze.py",
+    "source_sha256": "a08a896508f99566bc29c4110399c11f63262da9a87f9e5a5a0a0c611719dda0",
+    "packaged_sha256": "a08a896508f99566bc29c4110399c11f63262da9a87f9e5a5a0a0c611719dda0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/run_controls.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/run_controls.py",
+    "source_sha256": "3910bcf9bb0e9ce1e174f1b158fce2c9d2a61bb0e98057f7a2e70b15a8060e19",
+    "packaged_sha256": "3910bcf9bb0e9ce1e174f1b158fce2c9d2a61bb0e98057f7a2e70b15a8060e19"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/summarize_controls.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/summarize_controls.py",
+    "source_sha256": "a6b8d32fa1479a4681055e7e7e0f30bc717faaeece65cd99d873c7d674e3ee89",
+    "packaged_sha256": "a6b8d32fa1479a4681055e7e7e0f30bc717faaeece65cd99d873c7d674e3ee89"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/test_controls.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/test_controls.py",
+    "source_sha256": "770d35323806665953d443dd1ea891120b152882960c33eb97a5fe1d44ea5479",
+    "packaged_sha256": "770d35323806665953d443dd1ea891120b152882960c33eb97a5fe1d44ea5479"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Protokoll.md",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Protokoll.md",
+    "source_sha256": "f5017ec4b8b31f414628d922e0cd4be36f52cfbec7b8318bfca15e1c932b57d8",
+    "packaged_sha256": "f5017ec4b8b31f414628d922e0cd4be36f52cfbec7b8318bfca15e1c932b57d8"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/12_GLEITENDE_C1_FENSTER/run_test.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/12_GLEITENDE_C1_FENSTER/run_test.py",
+    "source_sha256": "ae2b441385145b7fe81b6ae7369575d0e4bd66f6cd063aa3668f41df67b93017",
+    "packaged_sha256": "ae2b441385145b7fe81b6ae7369575d0e4bd66f6cd063aa3668f41df67b93017"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/14_C1_EOG_EMG_STADIEN_KORRELATIONEN/analyze_correlations.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/14_C1_EOG_EMG_STADIEN_KORRELATIONEN/analyze_correlations.py",
+    "source_sha256": "a33deca305b5682ea9318b585c5b47ee9a6b6b549d008cd96af195f9fbbeb84b",
+    "packaged_sha256": "a33deca305b5682ea9318b585c5b47ee9a6b6b549d008cd96af195f9fbbeb84b"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/14_C1_EOG_EMG_STADIEN_KORRELATIONEN/test_correlations.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/14_C1_EOG_EMG_STADIEN_KORRELATIONEN/test_correlations.py",
+    "source_sha256": "e0f20ce00c35f408e961ce2a77a0e399daeb17f93b5edb24b455a485f1f963fe",
+    "packaged_sha256": "e0f20ce00c35f408e961ce2a77a0e399daeb17f93b5edb24b455a485f1f963fe"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/15_C1_AUTOKORRELATION_KONSTANTE_STADIEN/analyze_autocorrelation.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/15_C1_AUTOKORRELATION_KONSTANTE_STADIEN/analyze_autocorrelation.py",
+    "source_sha256": "f4b098a0a324d43c48b3d38c79588fead0ba2427c94e27dc30085a6a94cb1663",
+    "packaged_sha256": "f4b098a0a324d43c48b3d38c79588fead0ba2427c94e27dc30085a6a94cb1663"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/15_C1_AUTOKORRELATION_KONSTANTE_STADIEN/test_autocorrelation.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/15_C1_AUTOKORRELATION_KONSTANTE_STADIEN/test_autocorrelation.py",
+    "source_sha256": "fdad12abe114c06f49942e83675e195f7d24dd734d76c89f8f3179c9d6371a2f",
+    "packaged_sha256": "fdad12abe114c06f49942e83675e195f7d24dd734d76c89f8f3179c9d6371a2f"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/Extreme local differences/make_sequences.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/Extreme local differences/make_sequences.py",
+    "source_sha256": "0fa6a168609b8d08767ae50a64e2cc8261b97c4ee2a147aa8fab77a7aa33a797",
+    "packaged_sha256": "0fa6a168609b8d08767ae50a64e2cc8261b97c4ee2a147aa8fab77a7aa33a797"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/Extreme local differences/search_extreme_local.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/Extreme local differences/search_extreme_local.py",
+    "source_sha256": "758b243b09837cc37d72013dde1407878b65d142773f852c5f59dc7a74a2d601",
+    "packaged_sha256": "758b243b09837cc37d72013dde1407878b65d142773f852c5f59dc7a74a2d601"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/Extreme local differences/test_search.py",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/Extreme local differences/test_search.py",
+    "source_sha256": "754fb53ea4390c948a443dd1d6842e9d8e93feef61ec2ce9687ce4824c0799e4",
+    "packaged_sha256": "754fb53ea4390c948a443dd1d6842e9d8e93feef61ec2ce9687ce4824c0799e4"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Konfiguration/channels.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Konfiguration/channels.json",
+    "source_sha256": "b6e81a7903f435c5b9b2c04c119e27eec68fc8cb74105609e3591afa545c7c43",
+    "packaged_sha256": "b6e81a7903f435c5b9b2c04c119e27eec68fc8cb74105609e3591afa545c7c43"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Konfiguration/filter.npy",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Konfiguration/filter.npy",
+    "source_sha256": "ec31c8c7049e3140c2f664269a7dc3f1268bd6cc36b6b97068330f179ec75de9",
+    "packaged_sha256": "ec31c8c7049e3140c2f664269a7dc3f1268bd6cc36b6b97068330f179ec75de9"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Konfiguration/method.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Konfiguration/method.json",
+    "source_sha256": "080ee87a12c976df3a447448e630ca84e8a87d63951a13b104c68e6ead0fa82a",
+    "packaged_sha256": "080ee87a12c976df3a447448e630ca84e8a87d63951a13b104c68e6ead0fa82a"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Konfiguration/PCA_model.pkl",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Konfiguration/PCA_model.pkl",
+    "source_sha256": "12153f0a366095ad4acf424b83b0eb9ed4c43d9ff585c0b30411e7c6b174174b",
+    "packaged_sha256": "12153f0a366095ad4acf424b83b0eb9ed4c43d9ff585c0b30411e7c6b174174b"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/08_BESTAETIGUNGSPROTOKOLL/Bestaetigungsprotokoll_v1.md",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/08_BESTAETIGUNGSPROTOKOLL/Bestaetigungsprotokoll_v1.md",
+    "source_sha256": "28b83a8e7a76de9e62d6df2f9ce2852cec5a7fc1a28a0d2f3966128738b5b254",
+    "packaged_sha256": "28b83a8e7a76de9e62d6df2f9ce2852cec5a7fc1a28a0d2f3966128738b5b254"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/08_BESTAETIGUNGSPROTOKOLL/C1_Eichung.md",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/08_BESTAETIGUNGSPROTOKOLL/C1_Eichung.md",
+    "source_sha256": "3e60709da024f6ec2e109f50bb07ad3212ced9c0a02f2b4ae3b9a57c7cd9944b",
+    "packaged_sha256": "3e60709da024f6ec2e109f50bb07ad3212ced9c0a02f2b4ae3b9a57c7cd9944b"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/08_BESTAETIGUNGSPROTOKOLL/Protokoll_v1_Pruefsumme.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/08_BESTAETIGUNGSPROTOKOLL/Protokoll_v1_Pruefsumme.json",
+    "source_sha256": "4083a5c36b0d12d95bf0c14ac740e5df96fc0aaddb8ac9517c290b3cc230653f",
+    "packaged_sha256": "4083a5c36b0d12d95bf0c14ac740e5df96fc0aaddb8ac9517c290b3cc230653f"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/08_BESTAETIGUNGSPROTOKOLL/Quellstand.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/08_BESTAETIGUNGSPROTOKOLL/Quellstand.json",
+    "source_sha256": "d227be4e62f16aae50180c10c644b7c14d9985eea64d4a36b7f8ea475c6aba36",
+    "packaged_sha256": "d227be4e62f16aae50180c10c644b7c14d9985eea64d4a36b7f8ea475c6aba36"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/09_BESTAETIGUNG_STARTBEREIT/Referenz.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/09_BESTAETIGUNG_STARTBEREIT/Referenz.npz",
+    "source_sha256": "5e48fc53b2db8ac2114b8dcfd4b7d71f5cc7e4b86d5b82dd5e05ab11448d182f",
+    "packaged_sha256": "5e48fc53b2db8ac2114b8dcfd4b7d71f5cc7e4b86d5b82dd5e05ab11448d182f"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL01/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL01/C1_frozen.npz",
+    "source_sha256": "10101fe9df7ad13bdd37f997c714843a6e78fdec8577db158c35d85935a0a7b7",
+    "packaged_sha256": "10101fe9df7ad13bdd37f997c714843a6e78fdec8577db158c35d85935a0a7b7"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL01/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL01/metadata.json",
+    "source_sha256": "2c393b7f24076a3ea31a884ee276616bdaddc49fc5521f08cca8add0e906c329",
+    "packaged_sha256": "2c393b7f24076a3ea31a884ee276616bdaddc49fc5521f08cca8add0e906c329"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL02/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL02/C1_frozen.npz",
+    "source_sha256": "f4fc4fc412c0c7686c4690f913d4bd78e297ae72a7d8aa0197f9ef09e8016de0",
+    "packaged_sha256": "f4fc4fc412c0c7686c4690f913d4bd78e297ae72a7d8aa0197f9ef09e8016de0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL02/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL02/metadata.json",
+    "source_sha256": "1f096b32cdcd90dd8e9a30a67df241d52da847fdcc6d0f76e1fef3141aa2c947",
+    "packaged_sha256": "1f096b32cdcd90dd8e9a30a67df241d52da847fdcc6d0f76e1fef3141aa2c947"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL03/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL03/C1_frozen.npz",
+    "source_sha256": "05323d823fc5f5a634d780012732557020b1f6234db58c1e07127531150c99c4",
+    "packaged_sha256": "05323d823fc5f5a634d780012732557020b1f6234db58c1e07127531150c99c4"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL03/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL03/metadata.json",
+    "source_sha256": "e55b87e582a57eb01c6def49ca2edad85b9b6c5241cc35c588b55bfacbf92543",
+    "packaged_sha256": "e55b87e582a57eb01c6def49ca2edad85b9b6c5241cc35c588b55bfacbf92543"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL04/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL04/C1_frozen.npz",
+    "source_sha256": "b4b072539fbc5e99b4601de716aec6f1829a0ed11f8294f2eaa0b9488748d041",
+    "packaged_sha256": "b4b072539fbc5e99b4601de716aec6f1829a0ed11f8294f2eaa0b9488748d041"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL04/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL04/metadata.json",
+    "source_sha256": "5524d3849fd69dfb0fe8c2b5b935259566f783ffc8abf5d4a228e0121f88f932",
+    "packaged_sha256": "5524d3849fd69dfb0fe8c2b5b935259566f783ffc8abf5d4a228e0121f88f932"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL05/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL05/C1_frozen.npz",
+    "source_sha256": "0b2e5a1c8a44d4edd51f5160ba25dad1ca084cab5711344fdc111852e2b77c6c",
+    "packaged_sha256": "0b2e5a1c8a44d4edd51f5160ba25dad1ca084cab5711344fdc111852e2b77c6c"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL05/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL05/metadata.json",
+    "source_sha256": "5af54c2f99d84ba71968a0b195baed5bc7291c022f0585e291cdb9c603969dbf",
+    "packaged_sha256": "5af54c2f99d84ba71968a0b195baed5bc7291c022f0585e291cdb9c603969dbf"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL06/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL06/C1_frozen.npz",
+    "source_sha256": "526fbc11b256333f36cce3b18380b4254705adcf31a18d155d29e1d29c54f4d3",
+    "packaged_sha256": "526fbc11b256333f36cce3b18380b4254705adcf31a18d155d29e1d29c54f4d3"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL06/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL06/metadata.json",
+    "source_sha256": "0fc3a8aefaaafad9dd4740513eed93ca675fa513e1a0696f0dfa5776cd1c3cd7",
+    "packaged_sha256": "0fc3a8aefaaafad9dd4740513eed93ca675fa513e1a0696f0dfa5776cd1c3cd7"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL07/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL07/C1_frozen.npz",
+    "source_sha256": "3bd6ce139bf311abf5834a8e9a4e5f2c85e0de1b7e3b79e25a994efbba40cdd0",
+    "packaged_sha256": "3bd6ce139bf311abf5834a8e9a4e5f2c85e0de1b7e3b79e25a994efbba40cdd0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL07/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL07/metadata.json",
+    "source_sha256": "29807731acd831e66400a0bf9da852ba044fd252bb97812c1cfc49ddddc6bf21",
+    "packaged_sha256": "29807731acd831e66400a0bf9da852ba044fd252bb97812c1cfc49ddddc6bf21"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL09/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL09/C1_frozen.npz",
+    "source_sha256": "883b044d523e43e868fad00a7ad355f832adb7f25479b56d1b1a6dad0428051a",
+    "packaged_sha256": "883b044d523e43e868fad00a7ad355f832adb7f25479b56d1b1a6dad0428051a"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL09/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL09/metadata.json",
+    "source_sha256": "29808fcc93d13e354d422932fab31a67cc77d7959258269802a06328c3581777",
+    "packaged_sha256": "29808fcc93d13e354d422932fab31a67cc77d7959258269802a06328c3581777"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL10/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL10/C1_frozen.npz",
+    "source_sha256": "2003ec43f36ea588e43f9328e642b6ad106735594a6667574165a993b41660aa",
+    "packaged_sha256": "2003ec43f36ea588e43f9328e642b6ad106735594a6667574165a993b41660aa"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL10/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL10/metadata.json",
+    "source_sha256": "3782335fa9fe625e7ef9d0de9a27829650cef8b29f42a561cace37ce98d2d972",
+    "packaged_sha256": "3782335fa9fe625e7ef9d0de9a27829650cef8b29f42a561cace37ce98d2d972"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL11/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL11/C1_frozen.npz",
+    "source_sha256": "757236f9fa80938ca0c6aced6a90992e9cb09477ab9a687e41c71c78a5f13026",
+    "packaged_sha256": "757236f9fa80938ca0c6aced6a90992e9cb09477ab9a687e41c71c78a5f13026"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL11/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL11/metadata.json",
+    "source_sha256": "d890e136afcb6f4e240815781edd0211c5247c0734e54deb232ed8b177297f10",
+    "packaged_sha256": "d890e136afcb6f4e240815781edd0211c5247c0734e54deb232ed8b177297f10"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL12/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL12/C1_frozen.npz",
+    "source_sha256": "c6ec076151e857478c41fc4e6bad6b4b67345489ab5b66077afecfe02c3706fc",
+    "packaged_sha256": "c6ec076151e857478c41fc4e6bad6b4b67345489ab5b66077afecfe02c3706fc"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL12/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL12/metadata.json",
+    "source_sha256": "ad631238e77a9ebfc54e0fb43fd12aecb3d18566a4fefb690c33dcd47d92b2d7",
+    "packaged_sha256": "ad631238e77a9ebfc54e0fb43fd12aecb3d18566a4fefb690c33dcd47d92b2d7"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL13/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL13/C1_frozen.npz",
+    "source_sha256": "b7ef688e6aad157b2163e0e9e3f4b40e4469b89f9da24d75c866f2fd413174e8",
+    "packaged_sha256": "b7ef688e6aad157b2163e0e9e3f4b40e4469b89f9da24d75c866f2fd413174e8"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL13/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL13/metadata.json",
+    "source_sha256": "8a17507b00a0b40a8d3b4943f0a2e89c01876fe5f9507f815c7b2906c2089ab1",
+    "packaged_sha256": "8a17507b00a0b40a8d3b4943f0a2e89c01876fe5f9507f815c7b2906c2089ab1"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL14/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL14/C1_frozen.npz",
+    "source_sha256": "00ec792e4a1195cea1ad23400f088a67539a0ad27272f5c6c303149d400b0b97",
+    "packaged_sha256": "00ec792e4a1195cea1ad23400f088a67539a0ad27272f5c6c303149d400b0b97"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL14/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL14/metadata.json",
+    "source_sha256": "982ba80c6aeeeef14f66f0f9784c753e28afdaef214d510f5706533db4715d12",
+    "packaged_sha256": "982ba80c6aeeeef14f66f0f9784c753e28afdaef214d510f5706533db4715d12"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL15/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL15/C1_frozen.npz",
+    "source_sha256": "1a44a6900ae90542e75cc161bc947bcb6399e01f62316f1894e8dc30716f6378",
+    "packaged_sha256": "1a44a6900ae90542e75cc161bc947bcb6399e01f62316f1894e8dc30716f6378"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL15/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL15/metadata.json",
+    "source_sha256": "b03ca3cde64d483bf5608158615715ad89add2b279ea2047c535aa1c21473903",
+    "packaged_sha256": "b03ca3cde64d483bf5608158615715ad89add2b279ea2047c535aa1c21473903"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL16/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL16/C1_frozen.npz",
+    "source_sha256": "150e92f5ff5e4fd6012e41b4f051912e64de15216f664830b4cbb5cfb3e0c29e",
+    "packaged_sha256": "150e92f5ff5e4fd6012e41b4f051912e64de15216f664830b4cbb5cfb3e0c29e"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL16/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL16/metadata.json",
+    "source_sha256": "e5ddb9b62b45554feff99499aa1df5822f60c06331037b83898dbd1ff4e3985b",
+    "packaged_sha256": "e5ddb9b62b45554feff99499aa1df5822f60c06331037b83898dbd1ff4e3985b"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL17/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL17/C1_frozen.npz",
+    "source_sha256": "5b0a686136bba698cd8ba0728bd699786628eecfd9c6b9525bba2c5f98ba41a0",
+    "packaged_sha256": "5b0a686136bba698cd8ba0728bd699786628eecfd9c6b9525bba2c5f98ba41a0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL17/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL17/metadata.json",
+    "source_sha256": "eb0a98cb33e5dedbf4c43325d1077df3b74661bd6a41887773f62f8bdd75b5d0",
+    "packaged_sha256": "eb0a98cb33e5dedbf4c43325d1077df3b74661bd6a41887773f62f8bdd75b5d0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL18/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL18/C1_frozen.npz",
+    "source_sha256": "46f3c01335721ef4e93c88af20b57b0d88305d13a52ce5464ab71f7aa29b1c5b",
+    "packaged_sha256": "46f3c01335721ef4e93c88af20b57b0d88305d13a52ce5464ab71f7aa29b1c5b"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL18/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL18/metadata.json",
+    "source_sha256": "b5ac5c406c4042c0526c03e48a8c84e88eb3b5947fd30a3b146b04465e7b2052",
+    "packaged_sha256": "b5ac5c406c4042c0526c03e48a8c84e88eb3b5947fd30a3b146b04465e7b2052"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL19/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL19/C1_frozen.npz",
+    "source_sha256": "94755880b1c1875f0dda808752bcdee81b9c8b92bef4df754b2840e235fe5190",
+    "packaged_sha256": "94755880b1c1875f0dda808752bcdee81b9c8b92bef4df754b2840e235fe5190"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL19/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL19/metadata.json",
+    "source_sha256": "0af696753ebdcdebe4cf4d7559928df1ba8751b942f8ec07e48d4abe33e979de",
+    "packaged_sha256": "0af696753ebdcdebe4cf4d7559928df1ba8751b942f8ec07e48d4abe33e979de"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL20/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL20/C1_frozen.npz",
+    "source_sha256": "828f02670e6a9e960ff18840eba0356089438e7113657b66248f7d061ad10627",
+    "packaged_sha256": "828f02670e6a9e960ff18840eba0356089438e7113657b66248f7d061ad10627"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL20/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL20/metadata.json",
+    "source_sha256": "1c78e98e1d9a858a003d89eb42feb2520de0788a089b459173a8ab90771ff10a",
+    "packaged_sha256": "1c78e98e1d9a858a003d89eb42feb2520de0788a089b459173a8ab90771ff10a"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL21/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL21/C1_frozen.npz",
+    "source_sha256": "e2b55439b11ae346267c1960d7ee17ddca03b43615312ad6defedc4fd7aab6cb",
+    "packaged_sha256": "e2b55439b11ae346267c1960d7ee17ddca03b43615312ad6defedc4fd7aab6cb"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL21/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL21/metadata.json",
+    "source_sha256": "0eeebed6029769ee9cd51ccf4fe63ea97eb52765f1f0584e35b48b597511762f",
+    "packaged_sha256": "0eeebed6029769ee9cd51ccf4fe63ea97eb52765f1f0584e35b48b597511762f"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL22/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL22/C1_frozen.npz",
+    "source_sha256": "28f106d34c489a1c17174f12f826cacb6dd66a9905af7aadea43bdc03808f574",
+    "packaged_sha256": "28f106d34c489a1c17174f12f826cacb6dd66a9905af7aadea43bdc03808f574"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL22/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL22/metadata.json",
+    "source_sha256": "1f74e2afcf987c9c3cfa972a2f439e1270cf2876c09549be4bce1e3ebc2eb1d3",
+    "packaged_sha256": "1f74e2afcf987c9c3cfa972a2f439e1270cf2876c09549be4bce1e3ebc2eb1d3"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL23/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL23/C1_frozen.npz",
+    "source_sha256": "ecdc70b4a74cae5f3e45e811cb81afb80c960948792b5742d7da44dedfa9b4f0",
+    "packaged_sha256": "ecdc70b4a74cae5f3e45e811cb81afb80c960948792b5742d7da44dedfa9b4f0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL23/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL23/metadata.json",
+    "source_sha256": "0e75d871f6514f40f776c27027ed85cdcecd7b51426935f2286af4616390f1e8",
+    "packaged_sha256": "0e75d871f6514f40f776c27027ed85cdcecd7b51426935f2286af4616390f1e8"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL24/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL24/C1_frozen.npz",
+    "source_sha256": "e0a5fe4a707c0ed31092dc51c140d206a7859016a821ea68b9ea9fbf0c1746b2",
+    "packaged_sha256": "e0a5fe4a707c0ed31092dc51c140d206a7859016a821ea68b9ea9fbf0c1746b2"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL24/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL24/metadata.json",
+    "source_sha256": "9676c82ef1ba76ca68283187f519b123057c81cc802675eeba8338dee9d47da8",
+    "packaged_sha256": "9676c82ef1ba76ca68283187f519b123057c81cc802675eeba8338dee9d47da8"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL25/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL25/C1_frozen.npz",
+    "source_sha256": "507eac9ad8bea4a2d3b8625a1cef38b8536375f0ea9ff5dc344da2be9e874cf2",
+    "packaged_sha256": "507eac9ad8bea4a2d3b8625a1cef38b8536375f0ea9ff5dc344da2be9e874cf2"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL25/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL25/metadata.json",
+    "source_sha256": "49b2121e1cace33d723a5535b2f4bfd406a54fc8829957a35aa78576007bcb11",
+    "packaged_sha256": "49b2121e1cace33d723a5535b2f4bfd406a54fc8829957a35aa78576007bcb11"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL26/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL26/C1_frozen.npz",
+    "source_sha256": "cf29faf5fe6807c7593267d1dd421189b1898c75d06dad7e4549c736e676c938",
+    "packaged_sha256": "cf29faf5fe6807c7593267d1dd421189b1898c75d06dad7e4549c736e676c938"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL26/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL26/metadata.json",
+    "source_sha256": "b58acff04e356f87bbec013ca2d37b1760fbc186d853b05c1e332da20ae88b32",
+    "packaged_sha256": "b58acff04e356f87bbec013ca2d37b1760fbc186d853b05c1e332da20ae88b32"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL27/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL27/C1_frozen.npz",
+    "source_sha256": "7b9eb0e82cef9ec36455e259852f5e4d62c25e7f58c2bdc8d83b1c8deb75a0a5",
+    "packaged_sha256": "7b9eb0e82cef9ec36455e259852f5e4d62c25e7f58c2bdc8d83b1c8deb75a0a5"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL27/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL27/metadata.json",
+    "source_sha256": "e501890d2508a2ab0c9221cef8884b25d986534c8ecd9d639f4109f51b83965d",
+    "packaged_sha256": "e501890d2508a2ab0c9221cef8884b25d986534c8ecd9d639f4109f51b83965d"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL28/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL28/C1_frozen.npz",
+    "source_sha256": "55aff05a7e400b3f04c3cc59b9e5d876fc6f4044ba84caeda76e46ee372ff414",
+    "packaged_sha256": "55aff05a7e400b3f04c3cc59b9e5d876fc6f4044ba84caeda76e46ee372ff414"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL28/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL28/metadata.json",
+    "source_sha256": "88ec4322a68d5ac87ad886f6445ad27c763ad32e077c45a94e8dca67a1147716",
+    "packaged_sha256": "88ec4322a68d5ac87ad886f6445ad27c763ad32e077c45a94e8dca67a1147716"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL29/C1_frozen.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL29/C1_frozen.npz",
+    "source_sha256": "1a036084a34bc34ceda404820d22d7195968247c81d188b050f10748890b8764",
+    "packaged_sha256": "1a036084a34bc34ceda404820d22d7195968247c81d188b050f10748890b8764"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL29/metadata.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/07_C1_BATCH/Ergebnisse/EPCTL29/metadata.json",
+    "source_sha256": "ce61359d2ef85e1c706ad73932429b1a63f57887dfac4d789bee779a38e40c04",
+    "packaged_sha256": "ce61359d2ef85e1c706ad73932429b1a63f57887dfac4d789bee779a38e40c04"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL05_auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL05_auxiliary.npz",
+    "source_sha256": "b0ad8263672bb7e3e1aa11da3bb553fcf3c26125762e408c4f43281963f88ba4",
+    "packaged_sha256": "b0ad8263672bb7e3e1aa11da3bb553fcf3c26125762e408c4f43281963f88ba4"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL07_auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL07_auxiliary.npz",
+    "source_sha256": "74464930e6479440115d64d0f47401877a4d8a9f1af675d21d34698c76eeee52",
+    "packaged_sha256": "74464930e6479440115d64d0f47401877a4d8a9f1af675d21d34698c76eeee52"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL11_auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL11_auxiliary.npz",
+    "source_sha256": "282160189cd8860712fbd18f49f510751ec8386654b3659fcc470e03fcc04971",
+    "packaged_sha256": "282160189cd8860712fbd18f49f510751ec8386654b3659fcc470e03fcc04971"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL14_auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL14_auxiliary.npz",
+    "source_sha256": "119f7b8c2422906184d42aa09e9797966c29b54d251606cc78e8d450ff3e09ec",
+    "packaged_sha256": "119f7b8c2422906184d42aa09e9797966c29b54d251606cc78e8d450ff3e09ec"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL18_auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL18_auxiliary.npz",
+    "source_sha256": "1f96ebc347baed9568ce958ad27a5ed64e2addb5c5c5cb4e44d995e3380244cd",
+    "packaged_sha256": "1f96ebc347baed9568ce958ad27a5ed64e2addb5c5c5cb4e44d995e3380244cd"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL25_auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL25_auxiliary.npz",
+    "source_sha256": "4d572f6e25ed6edf0d455a9301e1e54feace21937ada4b94af324e66a515fc68",
+    "packaged_sha256": "4d572f6e25ed6edf0d455a9301e1e54feace21937ada4b94af324e66a515fc68"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL29_auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/EPCTL29_auxiliary.npz",
+    "source_sha256": "f143f4780bb296934c15febaf6cef578f8908c73c3d12fe9371d2c673d422ac7",
+    "packaged_sha256": "f143f4780bb296934c15febaf6cef578f8908c73c3d12fe9371d2c673d422ac7"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL05_clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL05_clean_C1.npz",
+    "source_sha256": "e0cc45f6aaffc0e2b2723fdfdc57d24f198eea07b22959b1f2d70d80601d5122",
+    "packaged_sha256": "e0cc45f6aaffc0e2b2723fdfdc57d24f198eea07b22959b1f2d70d80601d5122"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL07_clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL07_clean_C1.npz",
+    "source_sha256": "55b22ecda1cf4bb8845218736b4033c2937bd2aec273c194f7070ca3384979ae",
+    "packaged_sha256": "55b22ecda1cf4bb8845218736b4033c2937bd2aec273c194f7070ca3384979ae"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL11_clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL11_clean_C1.npz",
+    "source_sha256": "2e49f2ca3d8ff71ff6e3a6479468459035f7f0ade3ad3787b88c51f7bcc1f7d6",
+    "packaged_sha256": "2e49f2ca3d8ff71ff6e3a6479468459035f7f0ade3ad3787b88c51f7bcc1f7d6"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL14_clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL14_clean_C1.npz",
+    "source_sha256": "2a1b1c756db89a24b83865396c8220cf8997b59bd73dad913dffc5840111441a",
+    "packaged_sha256": "2a1b1c756db89a24b83865396c8220cf8997b59bd73dad913dffc5840111441a"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL18_clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL18_clean_C1.npz",
+    "source_sha256": "8098fb0481f0f4b0f4e93fae0a9d854a3ab681181b5b047c8e4a4856f0dec093",
+    "packaged_sha256": "8098fb0481f0f4b0f4e93fae0a9d854a3ab681181b5b047c8e4a4856f0dec093"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL25_clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL25_clean_C1.npz",
+    "source_sha256": "49f3191e314047170701be5a941631353371f4df669f2ebff990326637aa1f84",
+    "packaged_sha256": "49f3191e314047170701be5a941631353371f4df669f2ebff990326637aa1f84"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL29_clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/06_EOG_BEREINIGUNG/Ergebnisse/EPCTL29_clean_C1.npz",
+    "source_sha256": "6d1625747b81e83561d49612ade4c75bc5f720ef647c4ed3be01157e3178c314",
+    "packaged_sha256": "6d1625747b81e83561d49612ade4c75bc5f720ef647c4ed3be01157e3178c314"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL01/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL01/clean_C1.npz",
+    "source_sha256": "f21804c4391599ae6c29b80d2e29baf2d2e519827f633bca31a7e6b1418a08cd",
+    "packaged_sha256": "f21804c4391599ae6c29b80d2e29baf2d2e519827f633bca31a7e6b1418a08cd"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL01/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL01/auxiliary.npz",
+    "source_sha256": "9ed1012bd70da7a260a4612329e313c45146d67bdffbaecb91247208ab9cc803",
+    "packaged_sha256": "9ed1012bd70da7a260a4612329e313c45146d67bdffbaecb91247208ab9cc803"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL01/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL01/complete.json",
+    "source_sha256": "b8b67f491500709f3232f791428da3c479b08e5da365c96ac934518d3833acc4",
+    "packaged_sha256": "b8b67f491500709f3232f791428da3c479b08e5da365c96ac934518d3833acc4"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL02/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL02/clean_C1.npz",
+    "source_sha256": "2d23a751af9cac142d5c554b45527d2071965ea81c7cdce45d79c1063517a574",
+    "packaged_sha256": "2d23a751af9cac142d5c554b45527d2071965ea81c7cdce45d79c1063517a574"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL02/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL02/auxiliary.npz",
+    "source_sha256": "784cff0ae2cf866b26c344fb4b31984d1e407a749300b1934d7b324b52d9b7e5",
+    "packaged_sha256": "784cff0ae2cf866b26c344fb4b31984d1e407a749300b1934d7b324b52d9b7e5"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL02/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL02/complete.json",
+    "source_sha256": "33d834eff948cbc143ebca667839deaa6fb6a25f9e6151b5cd00203eaa372cd1",
+    "packaged_sha256": "33d834eff948cbc143ebca667839deaa6fb6a25f9e6151b5cd00203eaa372cd1"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL03/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL03/clean_C1.npz",
+    "source_sha256": "08606dcc69bbf9f9e941a2845a67e1ca3f28fe8588e9a975a69a7d24eb9808eb",
+    "packaged_sha256": "08606dcc69bbf9f9e941a2845a67e1ca3f28fe8588e9a975a69a7d24eb9808eb"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL03/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL03/auxiliary.npz",
+    "source_sha256": "1fd73d42aecc468e872828defe3ad111ebd0118288593eed54e3097c0230b564",
+    "packaged_sha256": "1fd73d42aecc468e872828defe3ad111ebd0118288593eed54e3097c0230b564"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL03/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL03/complete.json",
+    "source_sha256": "ce8380a2b655f93af35e85ac758a899f9a38de860ec1cafcb432f77e891ca778",
+    "packaged_sha256": "ce8380a2b655f93af35e85ac758a899f9a38de860ec1cafcb432f77e891ca778"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL04/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL04/clean_C1.npz",
+    "source_sha256": "dda7ecd8c2c6a6b49182a5f3285598426ee3cd96eaa828da1bbc1d332222b852",
+    "packaged_sha256": "dda7ecd8c2c6a6b49182a5f3285598426ee3cd96eaa828da1bbc1d332222b852"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL04/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL04/auxiliary.npz",
+    "source_sha256": "acf97e1bf7328938a0fcff809060c8e4c2bd55980772d5b3f45e43ee5a00bb33",
+    "packaged_sha256": "acf97e1bf7328938a0fcff809060c8e4c2bd55980772d5b3f45e43ee5a00bb33"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL04/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL04/complete.json",
+    "source_sha256": "b7ffa355f60f0737a552a84850fb99ad8509dd37e04359dae84c4542643e1853",
+    "packaged_sha256": "b7ffa355f60f0737a552a84850fb99ad8509dd37e04359dae84c4542643e1853"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL06/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL06/clean_C1.npz",
+    "source_sha256": "33abbe7f07ab7dda91697e6f387ddb79f29edc9aa3568b33682a4029c479787d",
+    "packaged_sha256": "33abbe7f07ab7dda91697e6f387ddb79f29edc9aa3568b33682a4029c479787d"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL06/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL06/auxiliary.npz",
+    "source_sha256": "a98cc11f01f8afafeedf3c1b80f5f3726be22bad8fd9ceb53747366db326a5aa",
+    "packaged_sha256": "a98cc11f01f8afafeedf3c1b80f5f3726be22bad8fd9ceb53747366db326a5aa"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL06/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL06/complete.json",
+    "source_sha256": "91e57f69941328af5d466f3c7457dd1936eba38e7f7caf81f338f026c3101964",
+    "packaged_sha256": "91e57f69941328af5d466f3c7457dd1936eba38e7f7caf81f338f026c3101964"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL09/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL09/clean_C1.npz",
+    "source_sha256": "b36c015e3b36b8a601efe53fba5fabd8878c007435544fc6d39e03e1a88a4938",
+    "packaged_sha256": "b36c015e3b36b8a601efe53fba5fabd8878c007435544fc6d39e03e1a88a4938"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL09/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL09/auxiliary.npz",
+    "source_sha256": "df3cf037a51a6a6fb04e9372a0d3417ea295fe9b4d98cccf79c168b019d87421",
+    "packaged_sha256": "df3cf037a51a6a6fb04e9372a0d3417ea295fe9b4d98cccf79c168b019d87421"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL09/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL09/complete.json",
+    "source_sha256": "d42d37814d95d13fce5e094adb67840e4304c64c4e94e0df28da8a14dd487ae7",
+    "packaged_sha256": "d42d37814d95d13fce5e094adb67840e4304c64c4e94e0df28da8a14dd487ae7"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL10/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL10/clean_C1.npz",
+    "source_sha256": "c22a712d315307dc68a2cf4e2d44934b518e2237ef36606cd20c1205251f984b",
+    "packaged_sha256": "c22a712d315307dc68a2cf4e2d44934b518e2237ef36606cd20c1205251f984b"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL10/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL10/auxiliary.npz",
+    "source_sha256": "a6e8ef1318fe376fab6e032b130682764e1562c07174aac86f3585b1cf40b4ad",
+    "packaged_sha256": "a6e8ef1318fe376fab6e032b130682764e1562c07174aac86f3585b1cf40b4ad"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL10/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL10/complete.json",
+    "source_sha256": "13d37a7514b3c480832cf10031f3bc5134b8bc68de7e6bc1b295116fafefd5f9",
+    "packaged_sha256": "13d37a7514b3c480832cf10031f3bc5134b8bc68de7e6bc1b295116fafefd5f9"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL12/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL12/clean_C1.npz",
+    "source_sha256": "8cb598e595a90f012c5976d633a7b5208e87e5047b92efb151d0bbb32f152779",
+    "packaged_sha256": "8cb598e595a90f012c5976d633a7b5208e87e5047b92efb151d0bbb32f152779"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL12/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL12/auxiliary.npz",
+    "source_sha256": "89d0a0926ee58f7552f6b147324ab6f6f419cddfe015caa7d7303793a3cca67f",
+    "packaged_sha256": "89d0a0926ee58f7552f6b147324ab6f6f419cddfe015caa7d7303793a3cca67f"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL12/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL12/complete.json",
+    "source_sha256": "4d54f144bf46188ef8de0fa94aa6cc1fe8188c2c4064e9d141b4b38333d7d16a",
+    "packaged_sha256": "4d54f144bf46188ef8de0fa94aa6cc1fe8188c2c4064e9d141b4b38333d7d16a"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL13/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL13/clean_C1.npz",
+    "source_sha256": "e25a7e2dd51faee2b43924d731fd0748f98bc2e482dcd469ae7949428dfd48fb",
+    "packaged_sha256": "e25a7e2dd51faee2b43924d731fd0748f98bc2e482dcd469ae7949428dfd48fb"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL13/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL13/auxiliary.npz",
+    "source_sha256": "f27a5260e7d29423430cc60a7e29e8055b816715cac06755cea990b0b0dfb4d2",
+    "packaged_sha256": "f27a5260e7d29423430cc60a7e29e8055b816715cac06755cea990b0b0dfb4d2"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL13/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL13/complete.json",
+    "source_sha256": "22d2048b14a1fb98d928a2ac8960555a5d48730e6d49831b7a6c734583416ea6",
+    "packaged_sha256": "22d2048b14a1fb98d928a2ac8960555a5d48730e6d49831b7a6c734583416ea6"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL15/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL15/clean_C1.npz",
+    "source_sha256": "5c7701f7970496b539dbc4dc12e4d32bfcf97309b48d1ec26ce2096102cd59e0",
+    "packaged_sha256": "5c7701f7970496b539dbc4dc12e4d32bfcf97309b48d1ec26ce2096102cd59e0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL15/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL15/auxiliary.npz",
+    "source_sha256": "54de2ee4f2736c65e3f0ed36015355c37019dbb525b120bfc57be8424517bc5c",
+    "packaged_sha256": "54de2ee4f2736c65e3f0ed36015355c37019dbb525b120bfc57be8424517bc5c"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL15/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL15/complete.json",
+    "source_sha256": "16bca6e8631864971721fd3ccc268877ddcfa9d96ab2e725342abcf9af591eb9",
+    "packaged_sha256": "16bca6e8631864971721fd3ccc268877ddcfa9d96ab2e725342abcf9af591eb9"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL16/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL16/clean_C1.npz",
+    "source_sha256": "55eb2db493f68b3a0171d8562d2b4113f03f48342127ac42db11353eb7fe2efc",
+    "packaged_sha256": "55eb2db493f68b3a0171d8562d2b4113f03f48342127ac42db11353eb7fe2efc"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL16/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL16/auxiliary.npz",
+    "source_sha256": "01a8fdae0acbe195069994053dc3b572d201c77d35aeb2208c05979494705fc0",
+    "packaged_sha256": "01a8fdae0acbe195069994053dc3b572d201c77d35aeb2208c05979494705fc0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL16/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL16/complete.json",
+    "source_sha256": "e1a4f88731699ade9c17ea911b86c049ff7ff48bd7e3de4e7a7f6d12c62290c0",
+    "packaged_sha256": "e1a4f88731699ade9c17ea911b86c049ff7ff48bd7e3de4e7a7f6d12c62290c0"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL17/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL17/clean_C1.npz",
+    "source_sha256": "390706e98c775b8ff93acbdb2ac776608da31a9f95bc304f0a52fc037ba2a530",
+    "packaged_sha256": "390706e98c775b8ff93acbdb2ac776608da31a9f95bc304f0a52fc037ba2a530"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL17/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL17/auxiliary.npz",
+    "source_sha256": "c912974561f81bb01a2fe222dc5da7d5c39dc37b94924ff2dacbdb0b426b06bf",
+    "packaged_sha256": "c912974561f81bb01a2fe222dc5da7d5c39dc37b94924ff2dacbdb0b426b06bf"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL17/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL17/complete.json",
+    "source_sha256": "614e3b8b7eb9e2cb5739224a031c9e0c98b21550e92207eaea4d77e7b0f5a964",
+    "packaged_sha256": "614e3b8b7eb9e2cb5739224a031c9e0c98b21550e92207eaea4d77e7b0f5a964"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL19/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL19/clean_C1.npz",
+    "source_sha256": "29f40daba094fd4eb0f33b9899c1cac89c36de2c28719d43828ac95d01f12c89",
+    "packaged_sha256": "29f40daba094fd4eb0f33b9899c1cac89c36de2c28719d43828ac95d01f12c89"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL19/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL19/auxiliary.npz",
+    "source_sha256": "76dd38da644e6be5c875d95028646f3a47745d9dd9bcbffdeb95ce5d9d5c84ab",
+    "packaged_sha256": "76dd38da644e6be5c875d95028646f3a47745d9dd9bcbffdeb95ce5d9d5c84ab"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL19/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL19/complete.json",
+    "source_sha256": "43f9e98a88aee8bf7774397a3ebd48e03c46fc92559403635c1673850d9cb87c",
+    "packaged_sha256": "43f9e98a88aee8bf7774397a3ebd48e03c46fc92559403635c1673850d9cb87c"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL20/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL20/clean_C1.npz",
+    "source_sha256": "84bfacc12e88f3aad0f28d8147f7aa04b92074233fb3818af923cff4c9e626ee",
+    "packaged_sha256": "84bfacc12e88f3aad0f28d8147f7aa04b92074233fb3818af923cff4c9e626ee"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL20/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL20/auxiliary.npz",
+    "source_sha256": "f2d69ef011737846dfa06419db047f3805b88018066396881ede2cc22904d684",
+    "packaged_sha256": "f2d69ef011737846dfa06419db047f3805b88018066396881ede2cc22904d684"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL20/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL20/complete.json",
+    "source_sha256": "e5eaa5c4838df9a61c5a76d9860e915a23a8b50f34c0d08a5f4e4b4be40f3001",
+    "packaged_sha256": "e5eaa5c4838df9a61c5a76d9860e915a23a8b50f34c0d08a5f4e4b4be40f3001"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL21/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL21/clean_C1.npz",
+    "source_sha256": "ff12cb3ef3d27ee127b8d35f810b5ec4176cc62a7fe5c0adc7df804e950e20bb",
+    "packaged_sha256": "ff12cb3ef3d27ee127b8d35f810b5ec4176cc62a7fe5c0adc7df804e950e20bb"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL21/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL21/auxiliary.npz",
+    "source_sha256": "d09582636253751218178edb0f3edd7dbb2b692cc116706001d4ff4fa990515f",
+    "packaged_sha256": "d09582636253751218178edb0f3edd7dbb2b692cc116706001d4ff4fa990515f"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL21/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL21/complete.json",
+    "source_sha256": "7d940112fd8a4ad5d1d44a403c7fcf7df17427f43c5d12f680fda4ea70bcfc9e",
+    "packaged_sha256": "7d940112fd8a4ad5d1d44a403c7fcf7df17427f43c5d12f680fda4ea70bcfc9e"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL22/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL22/clean_C1.npz",
+    "source_sha256": "a80349693b104cd5b312a49135aab3d537bb600c77d1611e543c777f81135af1",
+    "packaged_sha256": "a80349693b104cd5b312a49135aab3d537bb600c77d1611e543c777f81135af1"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL22/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL22/auxiliary.npz",
+    "source_sha256": "f276bc8dbbc0e25c620bc882aba71f860eeac4d7cb3911a78a05580d76be8a56",
+    "packaged_sha256": "f276bc8dbbc0e25c620bc882aba71f860eeac4d7cb3911a78a05580d76be8a56"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL22/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL22/complete.json",
+    "source_sha256": "20293490f75682d90291ab000b042ab467f08385bdb71ab0158a5e7aa96c2358",
+    "packaged_sha256": "20293490f75682d90291ab000b042ab467f08385bdb71ab0158a5e7aa96c2358"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL23/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL23/clean_C1.npz",
+    "source_sha256": "e4d233ec50630b61020422d7c28029de83c7e1cd0069319123b234d99269ac7d",
+    "packaged_sha256": "e4d233ec50630b61020422d7c28029de83c7e1cd0069319123b234d99269ac7d"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL23/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL23/auxiliary.npz",
+    "source_sha256": "1d550978fe98186ef3768037420ea9587ce0a8693d0586201a48a0ef4b027658",
+    "packaged_sha256": "1d550978fe98186ef3768037420ea9587ce0a8693d0586201a48a0ef4b027658"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL23/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL23/complete.json",
+    "source_sha256": "3e7fce82e466e5b7dccae85dee1b3e012c1741dbbb6757bc34ee2566ad520f0f",
+    "packaged_sha256": "3e7fce82e466e5b7dccae85dee1b3e012c1741dbbb6757bc34ee2566ad520f0f"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL24/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL24/clean_C1.npz",
+    "source_sha256": "4abd2e1899182f9e0823ee4de3b664ff8fb261431d64c2be030f504b3aa1f762",
+    "packaged_sha256": "4abd2e1899182f9e0823ee4de3b664ff8fb261431d64c2be030f504b3aa1f762"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL24/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL24/auxiliary.npz",
+    "source_sha256": "cc6915362580b73a8c1e36a6d3bb86a5ec9bdaa11187e6fc49065e2529c1d15d",
+    "packaged_sha256": "cc6915362580b73a8c1e36a6d3bb86a5ec9bdaa11187e6fc49065e2529c1d15d"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL24/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL24/complete.json",
+    "source_sha256": "9bccec7d21fb8416279b1c46dc34859838ee58f86d1c3e8f480f03c9024174fe",
+    "packaged_sha256": "9bccec7d21fb8416279b1c46dc34859838ee58f86d1c3e8f480f03c9024174fe"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL26/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL26/clean_C1.npz",
+    "source_sha256": "8c5c8ba1f8d33cacfe1312ad46765f3ba62f59dbea0e2eca537aa7ab1ad157de",
+    "packaged_sha256": "8c5c8ba1f8d33cacfe1312ad46765f3ba62f59dbea0e2eca537aa7ab1ad157de"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL26/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL26/auxiliary.npz",
+    "source_sha256": "8a239cb06f8bcc0dc96dd740c656656a4ba797340e60b9169bf924000f559398",
+    "packaged_sha256": "8a239cb06f8bcc0dc96dd740c656656a4ba797340e60b9169bf924000f559398"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL26/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL26/complete.json",
+    "source_sha256": "ddab7296de601bd1a0a3e187b93d5d2109056523e23ff38462f1f4aa6cfb6d50",
+    "packaged_sha256": "ddab7296de601bd1a0a3e187b93d5d2109056523e23ff38462f1f4aa6cfb6d50"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL27/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL27/clean_C1.npz",
+    "source_sha256": "6dd84788f973dedc04779088d85d4d0697edf1aebe82502a12841ddd523231d9",
+    "packaged_sha256": "6dd84788f973dedc04779088d85d4d0697edf1aebe82502a12841ddd523231d9"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL27/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL27/auxiliary.npz",
+    "source_sha256": "c1e7d514360bb64a10ae9684a18191439dcbeed659406640b694c57ff84510e8",
+    "packaged_sha256": "c1e7d514360bb64a10ae9684a18191439dcbeed659406640b694c57ff84510e8"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL27/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL27/complete.json",
+    "source_sha256": "0394c3ccea54f3122f5e9da4bc9452770360fc3299b3c1d46d07fe5a44906ef5",
+    "packaged_sha256": "0394c3ccea54f3122f5e9da4bc9452770360fc3299b3c1d46d07fe5a44906ef5"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL28/clean_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL28/clean_C1.npz",
+    "source_sha256": "72f3253e34d8d69552eed93100c807a2040053929f3d6096f55deb2654194151",
+    "packaged_sha256": "72f3253e34d8d69552eed93100c807a2040053929f3d6096f55deb2654194151"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL28/auxiliary.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL28/auxiliary.npz",
+    "source_sha256": "21e610b5de34c4be944a99a0560ca74a8afc989af5006c58c1e2f22926c88fbd",
+    "packaged_sha256": "21e610b5de34c4be944a99a0560ca74a8afc989af5006c58c1e2f22926c88fbd"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL28/complete.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/10_ARTEFAKTE_BESTAETIGUNG/Ergebnisse/EPCTL28/complete.json",
+    "source_sha256": "a423d9abd791194ad4d209163a4a33c2c1f5982666b0df92a10bfe326bb206b9",
+    "packaged_sha256": "a423d9abd791194ad4d209163a4a33c2c1f5982666b0df92a10bfe326bb206b9"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/Ergebnisse/ALLE_7_regional_contrast_nach_Schlafstadium.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/03_R1_ZEITVERLAEUFE/Ergebnisse/ALLE_7_regional_contrast_nach_Schlafstadium.json",
+    "source_sha256": "ffdcb0bfe5d660af35a38f86df517cab671f73b54116c50da2a65e2d7041a190",
+    "packaged_sha256": "ffdcb0bfe5d660af35a38f86df517cab671f73b54116c50da2a65e2d7041a190"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/05_EOG_EMG_nach_Schlafstadium.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/05_EOG_EMG_KONTROLLE/Ergebnisse/05_EOG_EMG_nach_Schlafstadium.json",
+    "source_sha256": "e0b2f7736769698e3014bd0048be0d9595158344d1b7aea396ad671428d5a00b",
+    "packaged_sha256": "e0b2f7736769698e3014bd0048be0d9595158344d1b7aea396ad671428d5a00b"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/12_GLEITENDE_C1_FENSTER/Ergebnisse/local_C1.npz",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/12_GLEITENDE_C1_FENSTER/Ergebnisse/local_C1.npz",
+    "source_sha256": "cb7b4e3adfc1f855511e56f95475bf90bdcbfb9e2825cb486e344a66fb9ac16f",
+    "packaged_sha256": "cb7b4e3adfc1f855511e56f95475bf90bdcbfb9e2825cb486e344a66fb9ac16f"
+  },
+  {
+    "source": "40_ANPHY_VORARBEITEN/12_GLEITENDE_C1_FENSTER/Ergebnisse/Resultate.json",
+    "packaged": "workflow/40_ANPHY_VORARBEITEN/12_GLEITENDE_C1_FENSTER/Ergebnisse/Resultate.json",
+    "source_sha256": "213fd5eb2a02378941c30a396f9632a250e846da2968899a5714fadf7bfc1290",
+    "packaged_sha256": "213fd5eb2a02378941c30a396f9632a250e846da2968899a5714fadf7bfc1290"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_01_C1_Introduction/make_figure.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_01_C1_Introduction/make_figure.py",
+    "source_sha256": "b6ae46246197ad8d21d5eb9f965fd88d1fcc875a38f070c593b6993e76a44c44",
+    "packaged_sha256": "b6ae46246197ad8d21d5eb9f965fd88d1fcc875a38f070c593b6993e76a44c44"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_02_All_Channel_Dynamics/make_figure.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_02_All_Channel_Dynamics/make_figure.py",
+    "source_sha256": "2b98911b550db243a192cb19f25ac1c2ade88f3dfb3c924d97852953dc28e2b7",
+    "packaged_sha256": "2b98911b550db243a192cb19f25ac1c2ade88f3dfb3c924d97852953dc28e2b7"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_03_Stage_Agreement/make_figure.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_03_Stage_Agreement/make_figure.py",
+    "source_sha256": "c397d0a93a2aa112c986dd508fdd1b831d2de38c9ed4cae6a92e78643bc4e42d",
+    "packaged_sha256": "c397d0a93a2aa112c986dd508fdd1b831d2de38c9ed4cae6a92e78643bc4e42d"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_04_Spatial_PCA/make_figure.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_04_Spatial_PCA/make_figure.py",
+    "source_sha256": "4c7254622921cc30404763ee7a324d540eb49518c8f6276b90737a324d9f3e81",
+    "packaged_sha256": "4c7254622921cc30404763ee7a324d540eb49518c8f6276b90737a324d9f3e81"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_05_Regional_Timing/make_figure.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_05_Regional_Timing/make_figure.py",
+    "source_sha256": "da9439e69296cf5fb14772c5e08ffe983a63a139eaf34fff58af186bacd0670b",
+    "packaged_sha256": "da9439e69296cf5fb14772c5e08ffe983a63a139eaf34fff58af186bacd0670b"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_06_Sliding_Window_Timing/make_figure.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_06_Sliding_Window_Timing/make_figure.py",
+    "source_sha256": "b438b084c6a3af5a39170056428cde93a72f3e4454c79497540dc372ac4a20fc",
+    "packaged_sha256": "b438b084c6a3af5a39170056428cde93a72f3e4454c79497540dc372ac4a20fc"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_07_Within_Stage_Fluctuations/compose_stage_figure.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_07_Within_Stage_Fluctuations/compose_stage_figure.py",
+    "source_sha256": "3d0d28f10ed05ca631051fd9b260adcddf14532372fc0a3f7cbee68bdcdcb75c",
+    "packaged_sha256": "3d0d28f10ed05ca631051fd9b260adcddf14532372fc0a3f7cbee68bdcdcb75c"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_07_Within_Stage_Fluctuations/make_figure.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_07_Within_Stage_Fluctuations/make_figure.py",
+    "source_sha256": "d9749ebc8259f9eddecfa34e57be5207035a6fb0934819ef7c523f4f9f4bf351",
+    "packaged_sha256": "d9749ebc8259f9eddecfa34e57be5207035a6fb0934819ef7c523f4f9f4bf351"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_07_Within_Stage_Fluctuations/plot_regional_densities.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_07_Within_Stage_Fluctuations/plot_regional_densities.py",
+    "source_sha256": "d47b9d1b59514b720cc907199009046ca8e721f122db81ea48de600287f5b57d",
+    "packaged_sha256": "d47b9d1b59514b720cc907199009046ca8e721f122db81ea48de600287f5b57d"
+  },
+  {
+    "source": "41_ANPHY_PAPER_FIGS/Figure_07_Within_Stage_Fluctuations/plot_stage_densities.py",
+    "packaged": "workflow/41_ANPHY_PAPER_FIGS/Figure_07_Within_Stage_Fluctuations/plot_stage_densities.py",
+    "source_sha256": "721586369a5e25ab8eb3fd6c7b74e02c440718ebc580283acbfc9b074c2494a9",
+    "packaged_sha256": "721586369a5e25ab8eb3fd6c7b74e02c440718ebc580283acbfc9b074c2494a9"
+  },
+  {
+    "source": "ANPHY_Pilot/ANPHY_download_remaining.py",
+    "packaged": "workflow/ANPHY_Pilot/ANPHY_download_remaining.py",
+    "source_sha256": "045af246d55469f2336cb920c5097f9201b7b45ee075f159f5527c74c6f46da7",
+    "packaged_sha256": "045af246d55469f2336cb920c5097f9201b7b45ee075f159f5527c74c6f46da7"
+  },
+  {
+    "source": "ANPHY_Pilot/anphy_verified_downloads.json",
+    "packaged": "workflow/ANPHY_Pilot/anphy_verified_downloads.json",
+    "source_sha256": "1c07329fff3314fc45241d300473e941b866f373f73ef1788cc49455ea269c1c",
+    "packaged_sha256": "1c07329fff3314fc45241d300473e941b866f373f73ef1788cc49455ea269c1c"
+  },
+  {
+    "source": "43_ANPHY_VIDEOS/anphy_c1_video.py",
+    "packaged": "workflow/43_ANPHY_VIDEOS/anphy_c1_video.py",
+    "source_sha256": "592edf2bdcbb1e73d9b68a4b2d1f20c84e1ffdcca85b2f38fb8fdd7845235113",
+    "packaged_sha256": "592edf2bdcbb1e73d9b68a4b2d1f20c84e1ffdcca85b2f38fb8fdd7845235113"
+  },
+  {
+    "source": "42_ANPHY_MANUSCRIPT/SupplementaryMaterial/KeepOld/build_supplement_figures.py",
+    "packaged": "workflow/42_ANPHY_MANUSCRIPT/SupplementaryMaterial/KeepOld/build_supplement_figures.py",
+    "source_sha256": "405b07eb8cde9fcb1fdb6dc6d5c4b8afd90b716a57e5b4f4fe176137bce8d778",
+    "packaged_sha256": "405b07eb8cde9fcb1fdb6dc6d5c4b8afd90b716a57e5b4f4fe176137bce8d778"
+  }
+]

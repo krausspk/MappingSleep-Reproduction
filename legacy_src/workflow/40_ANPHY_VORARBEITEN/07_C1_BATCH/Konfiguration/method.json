@@ -1,0 +1,27 @@
+{
+  "training_subjects": [
+    "EPCTL11",
+    "EPCTL14",
+    "EPCTL25",
+    "EPCTL29",
+    "EPCTL07",
+    "EPCTL18",
+    "EPCTL05"
+  ],
+  "model": "Seven-person pooled spectral filter and PCA frozen; no target spectral recalibration yet",
+  "epoch_seconds": 30,
+  "EEG_resample_Hz": 256,
+  "bandpass_Hz": [
+    0.1,
+    60
+  ],
+  "amplitude_limit_volts": 0.001,
+  "noise_band_Hz": [
+    45,
+    55
+  ],
+  "noise_RMS_limit_volts": 1e-05,
+  "normalization": "Per channel, mean and std across valid epochs of target night",
+  "feature": "sqrt(abs(rFFT)), first 1000 bins",
+  "electrical_rereference": false
+}

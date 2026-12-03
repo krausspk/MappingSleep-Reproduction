@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-13",
+  "platform": "Windows",
+  "python": "3.9.5",
+  "quick_replay": "passed",
+  "raw_recordings_bundled": false,
+  "raw_replay_all_28_during_packaging": false,
+  "unit_tests": {
+    "within_stage_correlations": 4,
+    "autocorrelations": 4,
+    "local_map_selection": 4,
+    "all_passed": true
+  },
+  "checks": [
+    "Fig2 arrays match original (absolute tolerance 1e-10)",
+    "Fig3 arrays match original (absolute tolerance 1e-10)",
+    "Fig4 arrays match original (absolute tolerance 1e-10)",
+    "Fig5 arrays match original (absolute tolerance 1e-10)",
+    "Fig7 arrays match original (absolute tolerance 1e-10)",
+    "14_C1_EOG_EMG_STADIEN_KORRELATIONEN full numerical table matches (absolute tolerance 1e-10)",
+    "15_C1_AUTOKORRELATION_KONSTANTE_STADIEN full numerical table matches (absolute tolerance 1e-10)",
+    "10_ARTEFAKTE_BESTAETIGUNG numerical results match",
+    "Extreme local differences numerical results match"
+  ],
+  "figures_regenerated": [
+    "Fig2",
+    "Fig3",
+    "Fig4",
+    "Fig5",
+    "Fig6 (from derived windows)",
+    "Fig7",
+    "Fig8",
+    "SupFig1",
+    "SupFig2",
+    "SupFig3",
+    "SupFig4",
+    "SupFig5",
+    "SupFig6",
+    "SupFig7",
+    "SupFig8",
+    "SupFig9"
+  ],
+  "figure1": "reference PDF only; raw waveform reproduction requires separate raw download",
+  "packaging_adaptations": [
+    "import-only pilot EDF helpers extracted unchanged",
+    "raw-free Fig6 renderer executes original lag/plot code on supplied derived windows",
+    "runner invokes original numerical functions in independent work directory",
+    "channel artifact checkpoints reduced to scalar replay/training diagnostics",
+    "readable frozen spectral model export; no change to numerical definitions"
+  ],
+  "model_refit": {
+    "passed": true,
+    "representative_spectra": 7000,
+    "max_C1_error": 1.4210854715202004e-14
+  }
+}

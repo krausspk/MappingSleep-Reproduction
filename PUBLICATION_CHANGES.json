@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "version": "v1.0.0",
+  "handoff_manifest_sha256": "55a33e83cd16d8ee071e39f08184242ba7fb01a090943c3b69ccf57ac4f1e1d7",
+  "handoff_code_archive_sha256": "ad31c0587dad6425aff6ecfbbd4785465f02cbb23e5c89f6dfda813236d19d57",
+  "derived_data_archive": {
+    "filename": "MappingSleep_DerivedData_20261203.tar.gz",
+    "sha256": "1c1f83ac943aa24d703f50bc9141d9d51cc4d3a0b762b93e6bdc5ddced61598d",
+    "bytes": 777513279,
+    "unchanged_from_handoff": true
+  },
+  "modified_files": {
+    "LICENSE_NOTICE.md": {
+      "handoff_sha256": "2aaab42f49cedecabb631b298fa71816d3efe0efac0ef1ea2443984b2928aa78",
+      "publication_sha256": "2ed45a70c95640f249d93afaf7871f0563fa00fb1eef0adb708503d42a2f428e"
+    },
+    "README.md": {
+      "handoff_sha256": "db2de15e276c9c0e638da5bccfa1a14851dc061df1ce2f3466014b85b9d840c9",
+      "publication_sha256": "2f6eaeb9995ee520418d4a919745b755ecbdddad60f738a0970aa0b571fcae19"
+    }
+  },
+  "added_files": {
+    "LICENSE": "03449c0216b751da3ebf07e9358a4ada6730b3efbe84f312b3110d8357a10cec",
+    "provenance/HANDOFF_MANIFEST_20261203.json": "55a33e83cd16d8ee071e39f08184242ba7fb01a090943c3b69ccf57ac4f1e1d7"
+  },
+  "purpose": "Apply the MIT code license selected by Patrick Krauss; document public download and reproduction steps; preserve original provenance and record publication-only changes.",
+  "unchanged": [
+    "all scientific source and runner files",
+    "requirements.txt",
+    ".gitignore",
+    ".gitattributes",
+    "GITHUB_HANDOFF.md",
+    "HANDOFF_VALIDATION.json",
+    "SOURCE_PROVENANCE.json",
+    "all artifacts"
+  ],
+  "manifest_note": "MANIFEST.json is the publication manifest. The exact original is retained in provenance/HANDOFF_MANIFEST_20261203.json. This change record and the publication manifest do not contain their own hashes."
+}

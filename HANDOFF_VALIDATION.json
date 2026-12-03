@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "completed": [
+    "ica_summary",
+    "ica_figures",
+    "reference_summary",
+    "reference_figures",
+    "confirmation",
+    "provenance",
+    "baseline_summary",
+    "baseline_figures",
+    "hann_summary",
+    "hann_audit",
+    "original"
+  ],
+  "groups_compared": [
+    "01_ARTIFACT_ICA",
+    "03_REFERENCE_NORMALIZATION",
+    "04_SPECTRAL_BASELINES",
+    "07_HANN_CONTROL"
+  ],
+  "full_raw_reprocessing_performed": false,
+  "private_ICA_pickle_deliberately_excluded": true,
+  "python": "3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]",
+  "package_manifest": "da148a306c872f2e1f478aafc6301d41c0aa9edc3c40b43b4cb434cab0efe5ab",
+  "original_numeric_comparison": {
+    "Autokorrelationen.csv": {
+      "rows": 94,
+      "maximum_absolute_difference": 2.220446049250313e-16,
+      "absolute_tolerance": 1e-12
+    },
+    "Ausgewaehlte_Abschnitte.csv": {
+      "rows": 9,
+      "maximum_absolute_difference": 2.220446049250313e-16,
+      "absolute_tolerance": 1e-12
+    }
+  },
+  "post_replay_documentation_only_changes": [
+    "README.md",
+    "SOURCE_PROVENANCE.json",
+    "artifacts/ARRAY_INVENTORY_REVISION.json",
+    "artifacts/paper/Latex/main.pdf",
+    "artifacts/paper/Latex/main.tex",
+    "artifacts/paper/Supplemental/SupMat.pdf",
+    "artifacts/paper/Supplemental/SupMat.tex",
+    "artifacts/paper/Supplemental/SupMat_clean.pdf",
+    "artifacts/paper/Supplemental/SupMat_clean.tex"
+  ],
+  "scientific_sources_and_data_unchanged_after_replay": true,
+  "public_GitHub_release": false,
+  "repository_remote_configured": false,
+  "raw_waveform_arrays_excluded": true,
+  "reviewer_reports_excluded": true
+}

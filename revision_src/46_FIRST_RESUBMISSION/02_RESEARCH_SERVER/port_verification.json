@@ -1,0 +1,6 @@
+{
+  "payload_files_verified": 67,
+  "original_code": "346faf1d797bdeff06d0dae63c0cfef8a7efaa400a3357fcbdce0445b4778b44",
+  "server_code": "2d8bbc033fdbe8d078f08ea477a8117bfb8b1bfa2f9f39a497700805dc9e4adc",
+  "only_change": "Windows process lock replaced by POSIX flock; scientific functions unchanged"
+}
